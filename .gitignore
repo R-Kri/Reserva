@@ -1,0 +1,11 @@
+# Node.js dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# If you want to be extra safe: ignore .env in any subfolder
+**/.env
+
+# Logs
+*.log
